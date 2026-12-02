@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pkg-about
-  version: "2.5.1"
+  version: "2.5.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 4efb55ea9dbe176bd631d6884493079bcacfb247b585768fd616841b9b9f2c10
+  sha256: 7c021e3862876ea78624bbbe716e2808804f0e0a49cb99570b70f829bc3b21ad
 
 build:
   number: 0
